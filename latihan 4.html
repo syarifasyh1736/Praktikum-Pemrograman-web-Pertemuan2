@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Warna dan Background CSS</title>
+    <link rel="stylesheet" href="04-warna-background.css" />
+  </head>
+  <body>
+    <h1>belajar warna dan background css</h1>
+
+    <!-- text color -->
+    <div class="section">
+      <h2>text color</h2>
+      <p class="color-name">warna dengan nama(red)</p>
+      <p class="color-hex">warna dengan hex(#3498db)</p>
+      <p class="color-rgb">warna dengan rgb(rgb(231, 76,60))</p>
+      <p class="color-rgba">warna dengan rgba(rgba (46, 204, 113, 0.8))</p>
+      <p class="color-hsl">warna dengan hsl(hsl(291, 64%, 42%))</p>
+    </div>
+
+    <!-- background color -->
+    <div class="section">
+      <h2>background color</h2>
+      <div class="bg-solid">background solid color</div>
+      <div class="bg-transparent">background dengan transparansi</div>
+      <div class="bg-gradient-linear">background dengan linear gradient</div>
+      <div class="bg-gradient-radial">background dengan radial gradient</div>
+      <div class="bg-gradient-multiple">background dengan multiple gradient</div>
+    </div>
+
+    <!-- background image -->
+    <div class="section">
+      <h2>background image</h2>
+      <div class="bg-image-url">
+        <h3>background dari url</h3>
+        <p>konten di atas background image</p>
+      </div>
+
+      <div class="bg-image-pattern">
+        <h3>background pattern</h3>
+        <p>background dengan pattern berulang</p>
+      </div>
+
+      <div class="bg-image-no-repeat">
+        <h3>background no repeat</h3>
+        <p>background image tanpa perulangan</p>
+      </div>
+    </div>
+
+    <!-- background position -->
+    <div class="section">
+      <h2>background position</h2>
+      <div class="bg-position-center">background position center</div>
+      <div class="bg-position-bottom-left">background position bottom left</div>
+      <div class="bg-position-custom">background position custom (30% 70%)</div>
+    </div>
+
+    <!-- background size -->
+    <div class="section">
+      <h2>background size</h2>
+      <div class="bg-size-cover">background size: cover</div>
+      <div class="bg-size-contain">background size: contain</div>
+      <div class="bg-size-custom">background size: 120px</div>
+    </div>
+
+    <!-- background attachment -->
+    <div class="section">
+      <h2>background attachment</h2>
+      <div class="bg-attachment-scroll">
+        <h3>background attachment: scroll (default)</h3>
+        <p>background bergerak mengikuti scroll</p>
+        <div style="height: 300px; overflow-y: scroll; border: 1px solid #ccc">
+          <div style="height: 600px; padding: 20px">
+            <p>scroll content ini untuk melihat efek background attachment</p>
+            <p>background akan bergerak mengikuti scroll</p>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit.</p>
+            <p>Error dolorum, laborum et praesentium reprehenderit omnis autem</p>
+            <p>accusantium. Ut alias ea expedita totam quasi atque id dolorem. Odit nam ullam quia!</p>
+            <p>Error dolorum, laborum et praesentium reprehenderit omnis autem</p>
+            <p>accusantium. Ut alias ea expedita totam quasi atque id dolorem. Odit nam ullam quia!</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="bg-attachment-fixed">
+        <h3>background attachment: fixed</h3>
+        <p>background tetap bekerja di-scroll (hanya bekerja pada body/viewport)</p>
+      </div>
+    </div>
+
+    <!-- multiple background -->
+    <div class="section">
+      <h2>multiple background</h2>
+      <div class="bg-multiple">
+        <h3>multiple background layers</h3>
+        <p>kombinasi beberapa background sekaligus</p>
+      </div>
+    </div>
+
+    <!-- color schemes -->
+    <div class="section">
+      <h2>color schemes</h2>
+      <div class="color-scheme">
+        <div class="scheme-primary">primary color</div>
+        <div class="scheme-secondary">secondary color</div>
+        <div class="scheme-success">success color</div>
+        <div class="scheme-warning">warning color</div>
+        <div class="scheme-danger">danger color</div>
+        <div class="scheme-info">info color</div>
+        <div class="scheme-light">light color</div>
+        <div class="scheme-dark">dark color</div>
+      </div>
+    </div>
+
+    <!-- advanced color techniques -->
+    <div class="section">
+      <h2>advanced color techniques</h2>
+      <div class="color-advanced">
+        <div class="hover-color">hover untuk melihat perubahan warna</div>
+        <div class="shadow-color">box dengan colored shadow</div>
+        <div class="border-color">border dengan warna custom</div>
+        <div class="text-gradient">text dengan gradient color</div>
+      </div>
+    </div>
+  </body>
+</html>
